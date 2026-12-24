@@ -72,7 +72,6 @@ The goal is to make software maintenance more evidence-driven, reliable, and les
 
 ### Open source
 
-- **Sugar Labs** — submitted a contribution to `speak-ai` improving fallback behavior for invalid Kokoro voice selections ([PR #155](https://github.com/sugarlabs/speak-ai/pull/155)).
 - Preparing for GSoC 2027 through contributions, codebase exploration, testing, and collaboration with maintainers.
 
 ### Experience & achievements
