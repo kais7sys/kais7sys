@@ -9,6 +9,8 @@ Building intelligent systems that make software easier to develop, maintain, and
 [![Portfolio](https://img.shields.io/badge/Portfolio-181818?style=for-the-badge&logo=vercel&logoColor=white)](https://kais-dev.lovable.app)
 [![GitHub](https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kais7sys)
 [![Maintenra](https://img.shields.io/badge/Building-Maintenra-181818?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Maintenra)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-181818?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kaisshaikh/)
+[![Instagram](https://img.shields.io/badge/Instagram-181818?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/YOUR_USERNAME/)
 
 </div>
 
