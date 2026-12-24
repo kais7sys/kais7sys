@@ -43,8 +43,6 @@ The goal is to make software maintenance more evidence-driven, reliable, and les
 | :--- | :--- | :--- |
 | **Maintenra** | AI-powered software maintenance and pull request intelligence. | In development |
 | **Nexus AI** | Multimodal financial analysis assistant combining market data, reasoning, and visualization. | Prototype |
-| **ADA** | Privacy-first desktop AI assistant concept with local processing and protected actions. | Design & planning |
-| **ReproKit** | Exploring tools for making software bugs easier to reproduce. | Planned |
 
 ### Technologies
 
@@ -80,10 +78,8 @@ The goal is to make software maintenance more evidence-driven, reliable, and les
 ### Experience & achievements
 
 - **Founder — Maintenra**
-- **Hackathon Mentor — NIAT** · Guided three student teams.
 - **Scaler Young Innovator Internship Challenge 5.0** · Certificate of Excellence.
-- **NIAT AI Bootcamp** · Second place.
-- **Harvard CS50x** · Coursework completed; final project pending.
+- **Harvard CS50x** · Coursework completed.
 
 ### What I'm working toward
 
