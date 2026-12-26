@@ -25,8 +25,6 @@ I learn by building, contributing to open source, and solving real engineering p
 - Contributing to open source and preparing for **Google Summer of Code 2027**.
 - Open to internships, research collaborations, and meaningful engineering projects.
 
-**Focus areas:** GitHub integrations · Cross-file impact analysis · Repository intelligence · Regression detection · Contributor workflows
-
 ### Selected projects
 
 | Project | Description | Status |
