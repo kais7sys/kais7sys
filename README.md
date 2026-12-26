@@ -4,7 +4,6 @@
 
 **AI Engineering · Developer Tools · Open Source**
 
-Building intelligent systems that make software easier to develop, maintain, and trust.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-181818?style=for-the-badge&logo=vercel&logoColor=white)](https://kais-dev.lovable.app)
 [![GitHub](https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kais7sys)
@@ -25,14 +24,6 @@ I learn by building, contributing to open source, and solving real engineering p
 - Exploring AI agents, dependency analysis, software reliability, and backend engineering.
 - Contributing to open source and preparing for **Google Summer of Code 2027**.
 - Open to internships, research collaborations, and meaningful engineering projects.
-
-### Currently building
-
-> **Maintenra — The new era of software maintenance.**
->
-> An AI-powered platform in development for helping engineering teams understand the impact of code changes, identify regressions, improve pull request reviews, and reduce maintenance overhead.
-
-The goal is to make software maintenance more evidence-driven, reliable, and less dependent on noisy automated feedback.
 
 **Focus areas:** GitHub integrations · Cross-file impact analysis · Repository intelligence · Regression detection · Contributor workflows
 
@@ -75,7 +66,6 @@ The goal is to make software maintenance more evidence-driven, reliable, and les
 
 ### Experience & achievements
 
-- **Founder — Maintenra**
 - **Scaler Young Innovator Internship Challenge 5.0** · Certificate of Excellence.
 - **Harvard CS50x** · Coursework completed.
 
@@ -92,6 +82,6 @@ The goal is to make software maintenance more evidence-driven, reliable, and les
 
 **Build with curiosity. Engineer with purpose.**
 
-[Explore my repositories](https://github.com/kais7sys?tab=repositories) · [Portfolio](https://kais-dev.lovable.app)
+[Explore my repositories](https://github.com/kais7sys?tab=repositories) · 
 
 </div>
